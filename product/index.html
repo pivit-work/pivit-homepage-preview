@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pivit 기능 둘러보기 — 팀이 매일 쓰는 화면</title>
-<meta name="description" content="Pivit(피빗) 의 스니핏 · OKR · 리소스 투입 · 1on1 · 조직도를 데모 조직의 실제 화면으로 탭을 넘기며 봅니다. 팀원 · 조직장 · 관리자가 언제 무엇을 하는지도 정리했습니다.">
+<title>인사담당자를 위한 Pivit — 흩어진 인사 정보를 한곳에, 목표에서 평가까지</title>
+<meta name="description" content="구성원의 목표 · 매일의 기록 · 1on1 · 피드백이 한 흐름으로 쌓이고, AI 가 그 기록으로 초안을 만듭니다. 확인과 결정은 사람이 합니다. 도입은 세 단계입니다.">
 <!-- 주소 — 운영은 서브도메인 product.pivit.work 로 세운다(머리 주석 «주소»). 그 전까지 이 canonical 은 아직 열리지 않은 주소다 -->
 <link rel="canonical" href="https://product.pivit.work/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pivit">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://product.pivit.work/">
-<meta property="og:title" content="Pivit 기능 둘러보기 — 팀이 매일 쓰는 화면">
-<meta property="og:description" content="스니핏 · OKR · 리소스 투입 · 1on1 · 조직도를 데모 조직의 실제 화면으로 탭을 넘기며 봅니다.">
+<meta property="og:title" content="인사담당자를 위한 Pivit — 흩어진 인사 정보를 한곳에, 목표에서 평가까지">
+<meta property="og:description" content="구성원의 목표 · 매일의 기록 · 1on1 · 피드백이 한 흐름으로 쌓이고, AI 가 그 기록으로 초안을 만듭니다. 확인과 결정은 사람이 합니다. 도입은 세 단계입니다.">
 <meta property="og:image" content="https://preview.pivit.work/v0.5/assets/og-image.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/assets/9b06400edc4a.png"><!-- 심볼 — 디자인 시스템 문서 brand/symbol-black.png (머리 주석 결정 6) -->
@@ -53,14 +53,16 @@
    · 스니핏 작성 창에는 이 세션이 예시 문장을 입력했다. 창이 자동 저장해 데모 조직 대표 계정에 10월 29일 스니핏 1건이 남았다(지우지 않았다 — 데모 조직 데이터).
    · 1on1 대시보드는 위쪽(브리핑 · 코칭 지표)만 잘랐다 — 아래 «주의 필요 45명 · 긴급» 카드 줄은 경고가 화면 대부분이라 소개에 쓰지 않는다(v4 결정 1-B 와 같은 이유).
    · 매니저 대시보드는 같은 이유(«오늘의 액션 큐 46 · 긴급»)로 쓰지 않았다. OKR 대시보드 트리는 축소 상태라 글자가 읽히지 않아 팀 OKR 화면을 골랐다.
-   · 결재 · 휴가 · 워크플로우는 데모 조직에 꺼져 있고(/approvals · /leave · /workflows 빈 화면) 베타 범위 밖이라(2026-10-28 정기미팅 결정) 화면 대신 «곧 출시» 카드 셋이다.
+   · 결재 · 휴가 · 워크플로우는 데모 조직에 꺼져 있고(/approvals · /leave · /workflows 빈 화면) 베타 범위 밖이라(2026-10-28 정기미팅 결정) 탭을 두지 않고 도입 아래 «곧 출시» 띠 한 줄이다(PW-3351 · spec-homepage-product-hr.md v0.7 §1-3).
+   · 2026-11-29 PW-3351 · PW-3352 — 인사담당자용 재구성(spec-homepage-product-hr.md v0.7). 탭 다섯(목표 정렬 · 업무 기록 · 시간 배분 · 1on1 · 피드백 · 평가) · 조직도 탭은 도입 2단계로.
+     탭 5 캡처 셋은 로컬 앱 데모 조직 «Pivit»(결재 · 휴가 패키지를 끈 상태) · 1440×900 · DPR 1.5 — 자세히는 그 패널 주석.
  ■ 주소 — 운영은 서브도메인 product.pivit.work (이 세션이 정했다 · David 확정 아님)
    이름 근거: 남동득이 예로 든 «프로덕트» 페이지(녹취 00:23:09 「얘 안에 … 프로덕트나 파트너 들어가면 그 내용들 들어가 있지 않나요?」) — 대상(실무자)이 아니라 내용(제품 상세)으로 짓는다.
    미리보기는 preview.pivit.work/product/ (같은 저장소 안 경로 — 서브도메인을 새로 따려면 가비아 DNS · 새 공개 저장소가 필요해 David 확인 뒤 운영 때 한다).
    링크는 전부 절대 주소(https://pivit.work/…)다 — 다른 호스트에 서도 첫 화면 · 기능 페이지 · 신청 안내 · 정책으로 간다.
  ■ 이 페이지 부품 (새로 쓴 CSS — 아래 «v6 다음» 블록)
    .p-hero(히어로 한 단 · 미리보기 없음) · .chain(v6 .flow 의 카드형 — 누르면 탭) · .tabs-bar/.tabs(§9-K 세그먼트 컨트롤 모양 · 위에 붙는다) · .panel · .shot(v6 .pv 프레임 + img) ·
-   .who-chip(v6 .who 와 같은 글자 · 테두리 칩) · .ops3/.op(v5 결재 · 휴가 카드 축소판) · .roles/.role · .tour-nav · .copy-note
+   .who-chip(v6 .who 와 같은 글자 · 테두리 칩) · .ops3/.op(해결 «AI 가 하는 일» 카드 여섯) · .roles/.role · .tour-nav · .copy-note
  ■ 앱과 · 경영진용과 다르게 한 부분 (사유)
    | 무엇 | 경영진용 v7 | 이 페이지 | 사유 |
    | 첫 화면 | 리소스 % 영상 + 대표의 질문 셋 | % 없는 한 단 + 이음 카드 | 남동득 ① · ③ |
@@ -709,6 +711,60 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
 }
 </style>
 
+<style>
+/* ═══ PW-3351 — 인사담당자용 재구성(spec-homepage-product-hr.md v0.7)에서 더한 배치만. 색은 위 토큰만 쓴다(§0 «새 색 없음»).
+   부품은 위 v6 것을 그대로 쓴다 — 문제 .prob · 흐름 .chain · AI 카드 .op · 도입 .step · 각자 하는 일 .role · 질문 .faq · 신청 .beta-box ═══ */
+.gnb-ext{margin-left:auto;padding:8px 12px;border-radius:var(--r-md);font-size:14px;line-height:20px;font-weight:600;color:var(--sub);text-decoration:none;white-space:nowrap;transition:all .2s}
+.gnb-ext:hover{background:var(--hover);color:var(--strong)}
+.gnb-ext + .gnb-cta{margin-left:0}
+.ext{margin-left:2px}
+.rep-line{display:none}
+.p-hero .hero-sub b{color:var(--strong);font-weight:700}
+.prob-grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.prob .vs{display:block;font-size:12px;line-height:18px;font-weight:700;color:var(--sub);margin-bottom:2px}
+.prob .ans .vs{color:var(--brand-deep)}
+.prob p.term,.step p.term{margin-top:14px;font-size:13px;line-height:20px;font-weight:400;color:var(--sub)}
+.term b{color:var(--strong);font-weight:700}
+.prob .term{padding-top:12px;border-top:1px dashed var(--border-light)}
+.chain.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.chain.five .who{font-family:var(--mono);font-size:14px;line-height:20px;font-weight:500;color:var(--brand-text)} /* 카드 번호 = 같은 페이지 .prob-no 값 */
+.flow-loop b{color:var(--strong)}
+.sub-head{margin-top:80px}
+.sub-head .sec-title{font-size:28px;line-height:36px}
+.ai-mark{display:inline-flex;align-items:center;padding:1px 8px;border-radius:9999px;background:var(--ai-bg);color:var(--ai);font-size:12px;line-height:18px;font-weight:700;vertical-align:1px}
+.op > .ai-mark{margin-bottom:2px}
+.op h4 .ai-mark{margin-left:4px}
+.ops3.ai6 .op h4{margin-top:10px}
+.trust{max-width:760px;margin:32px auto 0;padding:20px 24px;border-radius:var(--r-xl);background:var(--bg-section);border:1px solid var(--border-light)}
+.steps.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.step h3{margin-top:16px}
+.step p + p{margin-top:4px}
+.soon-band{margin-top:40px;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;padding:16px 20px;border-radius:var(--r-xl);background:var(--bg-section);border:1px solid var(--border-light)}
+.soon-band p{flex:1 1 320px;font-size:15px;line-height:23px;color:var(--text)}
+.soon-band p b{color:var(--strong)}
+.faq-list{margin:0 auto}
+.faq-more{margin-top:24px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;font-size:15px;line-height:22px;color:var(--sub);font-weight:600}
+.beta-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+@media (max-width:1100px){
+.prob-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chain.five{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chain.five li::after{display:none}
+}
+@media (max-width:860px){
+.gnb-ext{display:none}
+.gnb-ext + .gnb-cta{margin-left:auto}
+.rep-line{display:block;padding:16px 0;border-top:1px solid var(--border-light);text-align:center}
+.rep-line a{font-size:14px;line-height:20px;font-weight:600;color:var(--sub);text-decoration:none}
+.prob-grid.four,.steps.three{grid-template-columns:minmax(0,1fr)}
+.sub-head{margin-top:56px}
+}
+@media (max-width:560px){
+.chain.five{grid-template-columns:minmax(0,1fr)}
+.sub-head .sec-title{font-size:24px;line-height:32px}
+.beta-cta{margin-top:28px;flex-direction:column;gap:12px}
+.beta-box .beta-cta .btn{margin-top:0}
+}
+</style>
 </head>
 <body>
 <!-- v6 선 아이콘 한 벌 — 24 · 선 1.8 · currentColor (머리 주석 «글 → 그림 · 펼침») -->
@@ -727,123 +783,157 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
 </svg>
 
-<!-- ═══ GNB — 로고는 대표용 첫 화면(pivit.work)으로 간다. 이 페이지 안 이동 둘 + 대표용 소개 + 신청 ═══ -->
+<!-- ═══ GNB — spec-homepage-product-hr.md v0.7 §1-1 · §3 0 (PW-3351). 로고는 대표용 첫 화면(pivit.work)으로 간다.
+     페이지 안 이동은 앵커 다섯 하나로 묶고, «대표용 소개»는 앵커와 떨어진 오른쪽 끝 텍스트 링크 + ↗(같은 탭). 대상 전환 탭은 두지 않는다(§1-1 사유).
+     좁은 화면(≤860)은 지금 GNB 규칙대로 앵커를 숨기고, «대표용 소개 ↗»는 푸터 위 한 줄(.rep-line)로 내려간다 ═══ -->
 <header class="gnb">
   <div class="wrap">
     <a href="https://pivit.work/" class="logo" aria-label="pivit 첫 화면"><span class="logo-img" role="img" aria-label="pivit"></span></a>
     <nav class="gnb-links" aria-label="주요 메뉴">
-      <a href="#chain">이어지는 방식</a>
-      <a href="#tour">화면 둘러보기</a>
-      <a href="#roles">역할별로</a>
-      <a href="https://pivit.work/">대표용 소개</a>
+      <a href="#problem">문제</a>
+      <a href="#solution">해결</a>
+      <a href="#tour">화면</a>
+      <a href="#start">도입</a>
+      <a href="#faq">질문</a>
     </nav>
-    <a href="https://pivit.work/early-access/?from=product-nav" class="btn btn-md btn-primary gnb-cta">얼리 액세스 신청하기</a>
+    <a href="https://pivit.work/" class="gnb-ext">대표용 소개 <span class="ext" aria-hidden="true">↗</span></a>
+    <a href="https://pivit.work/early-access/?from=product-nav" class="btn btn-md btn-primary gnb-cta">얼리 액세스 신청</a>
   </div>
 </header>
 
 <main id="top">
 
-<!-- ═══ 머리 — 대상과 이 페이지가 무엇인지 한 줄씩. 문장은 기능 페이지 머리말(page-lead)을 줄인 것이다 ═══ -->
+<!-- ═══ ① 히어로 — §1-2 · §3 ①. 제목(h1)에는 AI 를 넣지 않는다 — AI 는 설명 한 문장 · 해결 «AI 가 하는 일» · 탭 안 «AI» 표시 세 자리에만(§1-2) ═══ -->
 <section class="p-hero">
   <div class="wrap">
-    <span class="eyebrow">팀원 · 조직장을 위한 기능 둘러보기</span>
-    <h1>팀이 매일 쓰는 화면을, <br><em>탭을 넘기며 봅니다</em></h1>
-    <p class="hero-sub">스니핏부터 OKR · 1on1 · 리소스 투입 · 조직도까지. 데모 조직의 실제 화면과 함께, 누가 언제 무엇을 하는지 정리했습니다.</p>
+    <span class="eyebrow">인사담당자를 위한 Pivit</span>
+    <h1>흩어진 인사 정보를 한곳에 모아, <br><em>목표에서 평가까지</em> 잇습니다</h1>
+    <p class="hero-sub">구성원의 목표 · 매일의 기록 · 1on1 · 피드백이 한 흐름으로 쌓이고, <b>AI 가 그 기록으로 초안</b>을 만듭니다. 확인과 결정은 사람이 합니다.</p>
     <div class="hero-cta">
       <a href="#tour" class="btn btn-lg btn-primary">화면 둘러보기</a>
-      <a href="https://pivit.work/" class="btn btn-lg btn-ghost">대표용 소개 보기</a>
+      <a href="#start" class="btn btn-lg btn-ghost">도입 방법 보기</a>
     </div>
   </div>
 </section>
 
-<!-- ═══ ① 이어지는 방식 — 남동득 «기업 목표와의 연계가 직관적이지 않다»에 대한 답. 퍼센트 없이 «기록 → 목표 → 대화 → 근거»의 고리만 보인다
-     문장 출처: pivit-page-snippet.html «이 기록은 어디에 쓰이나요?» · pivit-page-okr.html «목표는 어떻게 연결하나요?» · «평가와는 어떻게 연결되나요?» ·
-               pivit-page-one-on-one.html «1on1 준비 화면에는 무엇이 있나요?» · pivit-page-feedback.html 머리말
-     카드를 누르면 아래 같은 이름의 탭이 열린다(피드백 · 평가는 탭이 없어 1on1 탭) ═══ -->
-<section id="chain" class="sec-bg">
+<!-- ═══ ② 문제 — §3 ② 표 글자 그대로. 카드마다 «기존 방식 vs Pivit» 한 줄씩(§0 문구 규칙). 처음 나오는 용어 OKR · KR(카드 1) · 1on1(카드 3) 한 줄 정의는 §4 ═══ -->
+<section id="problem" class="sec-bg">
   <div class="wrap">
     <div class="sec-head center">
-      <span class="eyebrow">이어지는 방식</span>
-      <h2 class="sec-title">오늘 남긴 기록 하나가 <br>회사 목표까지 이어집니다</h2>
+      <span class="eyebrow">문제</span>
+      <h2 class="sec-title">인사담당자가 매번 부딪히는 <br>네 가지</h2>
     </div>
-    <ol class="chain">
-      <li><a href="#snippet" data-go="snippet">
-        <span class="ic-box"><svg class="ic"><use href="#i-pen"/></svg></span>
-        <span class="who">팀원 · 매일</span><h3>스니핏</h3>
-        <p>오늘 한 일과 컨디션을 남깁니다</p></a></li>
+    <div class="prob-grid four">
+      <div class="prob">
+        <div class="prob-no">01</div>
+        <h3>목표가 현장까지 내려가지 않는다</h3>
+        <p><span class="vs">기존 방식</span>회사 목표는 문서에, 개인 목표는 각자에</p>
+        <p class="ans"><span class="vs">Pivit</span>개인 KR 이 팀 KR 을, 팀 KR 이 회사 KR 을 가리켜 이어진다</p>
+        <p class="term"><b>OKR · KR</b> — 목표(Objective)와 그 달성을 재는 핵심 결과(Key Result)</p>
+      </div>
+      <div class="prob">
+        <div class="prob-no">02</div>
+        <h3>누가 무슨 일을 하는지 안 보인다</h3>
+        <p><span class="vs">기존 방식</span>주간 보고를 따로 걷는다</p>
+        <p class="ans"><span class="vs">Pivit</span>하루 한 번 남긴 기록이 그대로 근거가 된다</p>
+      </div>
+      <div class="prob">
+        <div class="prob-no">03</div>
+        <h3>1on1 이 형식으로 끝난다</h3>
+        <p><span class="vs">기존 방식</span>준비 없이 만나고 기록이 남지 않는다</p>
+        <p class="ans"><span class="vs">Pivit</span>KR 진척으로 시작해 액션 아이템으로 끝난다</p>
+        <p class="term"><b>1on1</b> — 조직장과 구성원이 정기적으로 나누는 일대일 대화</p>
+      </div>
+      <div class="prob">
+        <div class="prob-no">04</div>
+        <h3>평가가 기억에 기댄다</h3>
+        <p><span class="vs">기존 방식</span>평가 시즌에 기억을 더듬어 쓴다</p>
+        <p class="ans"><span class="vs">Pivit</span>분기 내내 쌓인 OKR · 기록 · 1on1 이 근거로 모인다</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ③ 해결 — ③-1 이어지는 흐름(§3 ③-1 · 단계 다섯 = 탭 다섯, 이름 · 순서 같음 — 단계 n 을 누르면 탭 n 이 열린다)
+     + ③-2 AI 가 하는 일(카드 여섯 · 신뢰 장치 셋 — 문장 출처는 §3 ③-2 표) ═══ -->
+<section id="solution">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">해결</span>
+      <h2 class="sec-title">매일의 기록이 <br>회사 목표까지 이어집니다</h2>
+    </div>
+    <ol class="chain five">
       <li><a href="#okr" data-go="okr">
         <span class="ic-box"><svg class="ic"><use href="#i-target"/></svg></span>
-        <span class="who">팀원 · 조직장</span><h3>OKR</h3>
-        <p>내 KR 은 팀 KR, 팀 KR 은 회사 KR 을 가리켜 이어집니다</p></a></li>
+        <span class="who">1</span><h3>목표 정렬</h3>
+        <p>구성원의 KR 이 팀과 회사 목표에 걸린다</p></a></li>
+      <li><a href="#snippet" data-go="snippet">
+        <span class="ic-box"><svg class="ic"><use href="#i-pen"/></svg></span>
+        <span class="who">2</span><h3>업무 기록</h3>
+        <p>하루 한 번 오늘 한 일을 남긴다</p></a></li>
+      <li><a href="#resource" data-go="resource">
+        <span class="ic-box"><svg class="ic"><use href="#i-layers"/></svg></span>
+        <span class="who">3</span><h3>시간 배분</h3>
+        <p>한 달에 한 번 내 시간이 어느 목표에 쓰였는지 적는다</p></a></li>
       <li><a href="#one-on-one" data-go="one-on-one">
         <span class="ic-box"><svg class="ic"><use href="#i-chat"/></svg></span>
-        <span class="who">조직장 · 팀원</span><h3>1on1</h3>
-        <p>KR 의 실제 진척과 자가평가를 놓고 이야기합니다</p></a></li>
-      <li><a href="#one-on-one" data-go="one-on-one">
+        <span class="who">4</span><h3>1on1</h3>
+        <p>기록을 놓고 이야기하고 다음 행동을 정한다</p></a></li>
+      <li><a href="#feedback" data-go="feedback">
         <span class="ic-box"><svg class="ic"><use href="#i-doc"/></svg></span>
-        <span class="who">조직장 · 평가 때</span><h3>피드백 · 평가</h3>
-        <p>그동안의 OKR · 스니핏 · 1on1 기록이 근거로 모입니다</p></a></li>
+        <span class="who">5</span><h3>피드백 · 평가</h3>
+        <p>쌓인 기록이 피드백과 평가의 근거가 된다</p></a></li>
     </ol>
-    <p class="flow-loop">기억이 아니라 기록으로 이야기합니다. 보고서를 따로 만들지 않습니다.</p>
+    <p class="flow-loop">기억이 아니라 <b>기록</b>으로 이야기합니다. 보고서를 따로 만들지 않습니다.</p>
+
+    <div class="sec-head center sub-head">
+      <h3 class="sec-title">초안은 AI 가, <br>결정은 사람이</h3>
+    </div>
+    <div class="ops3 ai6">
+      <div class="op"><span class="ai-mark">AI</span><h4>업무 기록 초안</h4><p>Jira · GitHub 활동으로 그날 기록 칸을 채웁니다</p></div>
+      <div class="op"><span class="ai-mark">AI</span><h4>1on1 브리핑</h4><p>최근 기록을 읽고 1on1 에서 다룰 주제를 추천합니다</p></div>
+      <div class="op"><span class="ai-mark">AI</span><h4>1on1 진행 스크립트</h4><p>아이스브레이킹부터 마무리까지 7단계 — 조직장만 봅니다</p></div>
+      <div class="op"><span class="ai-mark">AI</span><h4>액션 아이템</h4><p>담당과 기한을 붙여 뽑고, 다음 1on1 에서 다시 확인합니다</p></div>
+      <div class="op"><span class="ai-mark">AI</span><h4>피드백 초안</h4><p>기록 · OKR 진척 · 1on1 을 근거로 쓰고, 조직장이 고쳐 보냅니다</p></div>
+      <div class="op"><span class="ai-mark">AI</span><h4>평가 리포트 초안</h4><p>AI 가 만들고, 인사담당자가 검수한 뒤 보냅니다</p></div>
+    </div>
+    <ul class="feat-list trust">
+      <li><span>AI 는 <b>버튼을 눌러야</b> 움직입니다. 혼자 실행되지 않습니다.</span></li>
+      <li><span>AI 가 채운 칸은 <b>노란색</b>입니다. 사람이 확인해야 제출됩니다.</span></li>
+      <li><span>평가 등급은 <b>평가자가 직접</b> 고릅니다. AI 의 점수 제안은 참고로만 보입니다.</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- ═══ ② 화면 둘러보기 — 남동득 «각각의 탭을 한 번씩 눌러 주면서 … 스니핏부터 하나씩» (녹취 00:19:44)
-     탭 = 앱 GNB 순서(arch-nav-routing-policy.md §1 — 스니핏 1 · OKR 4 · 원온원 5 · 조직도 6 · 결재 8 · 휴가 11)에서 고르고, 리소스 투입(OKR › 내 리소스)은 OKR 다음에 둔다.
-     화면 = app.dev.pivit.work 데모 조직 «주식회사 피빗_1»(대표 계정 m+4@pivit.work) 실화면 캡처(2026-10-29 · Playwright · 1440×900 · DPR 1.5 · JPEG).
-       남동득 «영상이 AI 가 그대로 만든 느낌» · David «우리 디자인이 아니네»(녹취 00:03:33~00:04:41)에 따라 HTML 재현 영상(스니핏 · 1on1 · 워크플로우)은 쓰지 않았다.
-     탭마다 문장 = 같은 이름 기능 페이지(pivit-page-<slug>.html)의 질문 · 답을 줄인 것. 새 주장은 없다. «자세히»는 그 기능 페이지로 간다.
-     주소 해시(#snippet · #okr · #resource · #one-on-one · #org · #approval)로 탭을 바로 연다 — 남동득 «링크를 던지면서 이거 봐봐»(녹취 00:23:09). ═══ -->
-<section id="tour">
+<!-- ═══ ④ 화면 — §1-3 표 · §3 ④ 표. 탭 다섯 = 해결 단계 다섯(이름 · 순서 같음). 패널은 고민 한 줄(굵게) → Pivit 이 푸는 방식 셋(AI 줄에 «AI») → 실제 화면(캡처 + 캡션).
+     누가 · 언제 칩 · «자세히 →» · 넘기기 · «이 화면 링크 복사»는 종전 그대로. 캡처 1~4 = 종전 탭 캡처(app.dev.pivit.work 데모 조직 «주식회사 피빗_1» · 2026-10-29 · 1440×900 · DPR 1.5).
+     주소 해시(#okr · #snippet · #resource · #one-on-one · #feedback)로 탭을 바로 연다. 조직도 탭은 도입 2단계로, 결재 · 휴가는 도입 아래 «곧 출시» 띠로 옮겼다(§1-3) ═══ -->
+<section id="tour" class="sec-bg">
   <div class="wrap">
     <div class="sec-head center">
-      <span class="eyebrow">화면 둘러보기</span>
-      <h2 class="sec-title">탭을 넘기며 <br>실제 화면을 보세요</h2>
+      <span class="eyebrow">화면</span>
+      <h2 class="sec-title">단계마다, <br>실제 화면으로</h2>
     </div>
 
     <div class="tabs-bar">
-      <div class="tabs" role="tablist" aria-label="기능">
-        <button type="button" role="tab" id="t-snippet" aria-controls="snippet" aria-selected="true" data-tab="snippet"><svg class="ic"><use href="#i-pen"/></svg>스니핏</button>
-        <button type="button" role="tab" id="t-okr" aria-controls="okr" aria-selected="false" data-tab="okr" tabindex="-1"><svg class="ic"><use href="#i-target"/></svg>OKR</button>
-        <button type="button" role="tab" id="t-resource" aria-controls="resource" aria-selected="false" data-tab="resource" tabindex="-1"><svg class="ic"><use href="#i-layers"/></svg>리소스 투입</button>
+      <div class="tabs" role="tablist" aria-label="단계">
+        <button type="button" role="tab" id="t-okr" aria-controls="okr" aria-selected="true" data-tab="okr"><svg class="ic"><use href="#i-target"/></svg>목표 정렬</button>
+        <button type="button" role="tab" id="t-snippet" aria-controls="snippet" aria-selected="false" data-tab="snippet" tabindex="-1"><svg class="ic"><use href="#i-pen"/></svg>업무 기록</button>
+        <button type="button" role="tab" id="t-resource" aria-controls="resource" aria-selected="false" data-tab="resource" tabindex="-1"><svg class="ic"><use href="#i-layers"/></svg>시간 배분</button>
         <button type="button" role="tab" id="t-one-on-one" aria-controls="one-on-one" aria-selected="false" data-tab="one-on-one" tabindex="-1"><svg class="ic"><use href="#i-chat"/></svg>1on1</button>
-        <button type="button" role="tab" id="t-org" aria-controls="org" aria-selected="false" data-tab="org" tabindex="-1"><svg class="ic"><use href="#i-users"/></svg>조직도</button>
-        <button type="button" role="tab" id="t-approval" aria-controls="approval" aria-selected="false" data-tab="approval" tabindex="-1"><svg class="ic"><use href="#i-flow"/></svg>결재 · 휴가<span class="soon">곧 출시</span></button>
+        <button type="button" role="tab" id="t-feedback" aria-controls="feedback" aria-selected="false" data-tab="feedback" tabindex="-1"><svg class="ic"><use href="#i-doc"/></svg>피드백 · 평가</button>
       </div>
     </div>
 
-    <!-- 스니핏 — pivit-page-snippet.html (무엇을 적나요 · 작성 시간을 줄일 수 있나요 · 이 기록은 어디에 쓰이나요)
-         화면: 스니핏 › 스니핏 작성 창(What · Why). 예시 문장을 이 세션이 입력했다 — 창의 자동 저장으로 데모 조직 대표 계정에 10월 29일 스니핏 1건이 남았다(dev 데모 조직 · 예시 인물) -->
-    <div class="panel" role="tabpanel" id="snippet" aria-labelledby="t-snippet">
-      <div class="panel-copy">
-        <div class="who-row"><span class="who-chip">팀원</span><span class="who-chip">매일 · 하루 한 번</span></div>
-        <h3>오늘 한 일을 한 번 남기면, 판단의 근거가 됩니다</h3>
-        <p class="one">그날의 업무 기록과 컨디션을 남깁니다. 컨디션은 본인이 직접 적습니다.</p>
-        <ul class="feat-list">
-          <li>Jira · GitHub 계정을 이어 둔 뒤 [오늘 활동으로 초안 채우기] 버튼을 누르면 그날 활동으로 AI 초안이 칸마다 채워집니다.</li>
-          <li>AI 가 채운 칸은 본인이 확인해야 제출됩니다. 확인하지 않은 칸이 남으면 제출되지 않습니다.</li>
-          <li>스니핏에 붙인 프로젝트로 투입 비율 추정치를 만들고, 조직장의 AI 브리핑과 1on1 추천 어젠다도 최근 스니핏을 읽습니다.</li>
-        </ul>
-        <div class="panel-foot"><a class="more-link" href="https://pivit.work/snippet/">데일리 스니핏 자세히 →</a></div>
-      </div>
-      <figure class="shot">
-        <div class="pv"><div class="pv-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
-          <img src="/assets/a7ddcf6de0f3.jpg" width="2160" height="1350" loading="lazy" alt="Pivit 스니핏 작성 창 — 날짜 2026.10.29, What 칸에 «결제 개편 — 정기결제 실패 재시도 로직 코드 리뷰를 반영하고 스테이징에 배포했다», Why 칸에 «결제 실패로 생기는 의도치 않은 해지를 줄이기 위해서다»가 적힌 모습"></div>
-        <figcaption>스니핏 › 스니핏 작성 (데모 조직의 실제 화면 · 예시 내용)</figcaption>
-      </figure>
-    </div>
-
-    <!-- OKR — pivit-page-okr.html (목표는 어떻게 연결하나요 · 진척은 언제 확인하나요 · 누가 목표를 앞으로 움직이는지)
-         화면: OKR › 팀 OKR › 경영지원팀 — «연결된 상위 OKR»(전사 · 본부 OKR). 남동득 «기업 목표와의 연계»를 가장 직접 보이는 화면이라 대시보드 트리 대신 골랐다 -->
+    <!-- 1 목표 정렬 — 화면: OKR › 팀 OKR › 경영지원팀 «연결된 상위 OKR» (종전 OKR 탭 캡처) -->
     <div class="panel" role="tabpanel" id="okr" aria-labelledby="t-okr">
       <div class="panel-copy">
         <div class="who-row"><span class="who-chip">팀원 · 조직장</span><span class="who-chip">분기 초 세우고 · 수시로 갱신</span></div>
-        <h3>내 목표가 팀과 회사 목표 어디에 걸려 있는지 봅니다</h3>
-        <p class="one">팀과 개인의 KR 은 위 단계의 KR 을 가리켜 연결됩니다.</p>
+        <h3>회사 목표가 구성원까지 내려가나요?</h3>
         <ul class="feat-list">
-          <li>팀 OKR 화면 위쪽에 이어져 있는 상위 OKR(전사 · 본부)이 함께 나옵니다.</li>
-          <li>설정 화면은 사람마다 「정렬됨」인지, 팀 OKR 이나 상위 OKR 과 끊겨 있는지, 아직 개인 OKR 을 쓰지 않았는지를 보여 줍니다.</li>
-          <li>분기 말을 기다리지 않습니다. KR 진척이 갱신되는 대로 OKR 대시보드가 전사부터 팀 · 개인까지 지금의 진척을 보여 줍니다.</li>
+          <li><span>팀과 개인의 KR 은 위 단계의 KR 을 가리켜 연결됩니다</span></li>
+          <li><span>사람마다 «정렬됨»인지, 끊겨 있는지, 아직 개인 OKR 을 쓰지 않았는지 보입니다</span></li>
+          <li><span>분기 말을 기다리지 않고 지금의 진척을 봅니다</span></li>
         </ul>
         <div class="panel-foot"><a class="more-link" href="https://pivit.work/okr/">OKR · 목표 관리 자세히 →</a></div>
       </div>
@@ -854,17 +944,34 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
       </figure>
     </div>
 
-    <!-- 리소스 투입 — pivit-page-resource.html (투입 비율은 누가 · 어떻게 적나요 · 평가 점수나 인건비 정산에 쓰이나요 · 누가 어디까지 볼 수 있나요)
-         화면: OKR › 내 리소스 › 리소스 투입 › 내 입력. 대표용 첫 화면은 «조직 현황»(대표의 눈)이고, 여기는 팀원이 적는 «내 입력»(실무자의 손)이다 -->
+    <!-- 2 업무 기록 — 화면: 스니핏 › 스니핏 작성 창 (종전 스니핏 탭 캡처). 캡션에서 «스니핏» 이름을 한 번 밝힌다(§4) -->
+    <div class="panel" role="tabpanel" id="snippet" aria-labelledby="t-snippet">
+      <div class="panel-copy">
+        <div class="who-row"><span class="who-chip">팀원</span><span class="who-chip">매일 · 하루 한 번</span></div>
+        <h3>누가 무슨 일을 하는지 보이나요?</h3>
+        <ul class="feat-list">
+          <li><span>구성원이 하루 한 번 오늘 한 일과 컨디션을 남깁니다</span></li>
+          <li><span>버튼을 누르면 Jira · GitHub 활동으로 <span class="ai-mark">AI</span> 초안이 채워지고, 확인하지 않은 칸이 있으면 제출되지 않습니다</span></li>
+          <li><span>이 기록을 1on1 브리핑과 피드백이 근거로 읽습니다</span></li>
+        </ul>
+        <div class="panel-foot"><a class="more-link" href="https://pivit.work/snippet/">데일리 스니핏 자세히 →</a></div>
+      </div>
+      <figure class="shot">
+        <div class="pv"><div class="pv-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="/assets/a7ddcf6de0f3.jpg" width="2160" height="1350" loading="lazy" alt="Pivit 스니핏 작성 창 — 날짜 2026.10.29, What 칸에 «결제 개편 — 정기결제 실패 재시도 로직 코드 리뷰를 반영하고 스테이징에 배포했다», Why 칸에 «결제 실패로 생기는 의도치 않은 해지를 줄이기 위해서다»가 적힌 모습"></div>
+        <figcaption>스니핏 › 스니핏 작성 — Pivit 은 하루 한 번 남기는 업무 기록을 «스니핏»이라 부릅니다 (데모 조직의 실제 화면 · 예시 내용)</figcaption>
+      </figure>
+    </div>
+
+    <!-- 3 시간 배분 — 화면: OKR › 내 리소스 › 리소스 투입 › 내 입력 (종전 리소스 투입 탭 캡처) -->
     <div class="panel" role="tabpanel" id="resource" aria-labelledby="t-resource">
       <div class="panel-copy">
         <div class="who-row"><span class="who-chip">팀원</span><span class="who-chip">한 달에 한 번</span></div>
-        <h3>한 달에 한 번, 내 시간이 어디에 쓰였는지 적습니다</h3>
-        <p class="one">기준은 프로젝트 규모가 아니라 본인의 가용 업무 시간입니다.</p>
+        <h3>사람의 시간이 어느 목표에 쓰이나요?</h3>
         <ul class="feat-list">
-          <li>투입 항목으로 프로젝트와 함께 내 OKR 의 KR 을 불러올 수 있어, 시간이 어느 목표에 쓰였는지도 남습니다.</li>
-          <li>최근 7일 스니핏에 프로젝트 태그가 3건 이상이면 추정치를 함께 보여 줍니다. 추정치는 참고용이고, 본인이 저장해야 반영됩니다.</li>
-          <li>평가 점수나 인건비 정산에 쓰지 않습니다. 일을 어디에 더 맡길지 함께 정하기 위한 값입니다.</li>
+          <li><span>한 달에 한 번, 본인 가용 시간 기준으로 프로젝트와 KR 에 쓴 시간을 적습니다</span></li>
+          <li><span>기록으로 만든 추정치는 참고용이고 본인이 저장해야 반영됩니다</span></li>
+          <li><span><b>평가 점수나 인건비 정산에 쓰지 않습니다</b></span></li>
         </ul>
         <div class="panel-foot"><a class="more-link" href="https://pivit.work/resource/">리소스 투입 현황 자세히 →</a></div>
       </div>
@@ -875,19 +982,17 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
       </figure>
     </div>
 
-    <!-- 1on1 — pivit-page-one-on-one.html (준비 화면 · 진행 스크립트 · 미팅이 끝나면 · 무엇을 이야기할지) · pivit-page-feedback.html 머리말
-         화면: 원온원 › 대시보드(조직장) 위쪽 — 팀 현황 브리핑 · 이번 달 1on1 코칭 지표. 아래 «주의 필요» 카드 줄은 잘랐다(대표용 v4 결정 1-B 와 같은 이유 — 경고 중심 화면을 소개에 쓰지 않는다) -->
+    <!-- 4 1on1 — 화면: 원온원 › 대시보드(조직장) 위쪽 (종전 1on1 탭 캡처). «AI 피드백 자세히 →»는 탭 5 로 옮겼다(§3 ④ 표 «자세히» 칸) -->
     <div class="panel" role="tabpanel" id="one-on-one" aria-labelledby="t-one-on-one">
       <div class="panel-copy">
         <div class="who-row"><span class="who-chip">조직장 · 팀원</span><span class="who-chip">1on1 전 · 중 · 후</span></div>
-        <h3>숫자에서 시작해, 액션 아이템으로 끝나는 1on1</h3>
-        <p class="one">팀원의 KR 별 실제 진척과 자가평가를 나란히 놓고 대화를 시작합니다.</p>
+        <h3>1on1 이 대화로 끝나지 않고 다음 행동으로 이어지나요?</h3>
         <ul class="feat-list">
-          <li>조직장이 「진행 스크립트 생성」을 누르면 AI 가 아이스브레이킹부터 마무리까지 7단계 스크립트를 만듭니다. 스크립트는 조직장만 봅니다.</li>
-          <li>미팅이 끝나면 AI 가 담당과 기한이 붙은 액션 아이템을 뽑아 두고, 다음 1on1 준비 화면에서 다시 확인합니다.</li>
-          <li>피드백을 쓸 때 「AI 추천 받기」를 누르면 스니핏 · OKR 진척 · 1on1 기록을 근거로 초안이 만들어지고, 조직장이 고쳐서 보냅니다.</li>
+          <li><span>KR 진척과 자가평가를 나란히 놓고 시작합니다</span></li>
+          <li><span><span class="ai-mark">AI</span> 진행 스크립트와 액션 아이템</span></li>
+          <li><span>다음 1on1 준비 화면에서 지난 액션 아이템을 다시 확인합니다</span></li>
         </ul>
-        <div class="panel-foot"><a class="more-link" href="https://pivit.work/one-on-one/">1on1 자세히 →</a><a class="more-link" href="https://pivit.work/feedback/">AI 피드백 자세히 →</a></div>
+        <div class="panel-foot"><a class="more-link" href="https://pivit.work/one-on-one/">1on1 자세히 →</a></div>
       </div>
       <figure class="shot">
         <div class="pv"><div class="pv-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -896,45 +1001,28 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
       </figure>
     </div>
 
-    <!-- 조직도 — 조직도-renewal-with-public-card/org-chart-public-card-spec.md (트리 · 리스트 · 스쿼드) · screen-org-chart-squad.policy.md §1 조직 모델 1 · 4
-         화면: 조직도 › 트리. 대표용 v7 «두 축» 블록(SH 의견)과 같은 이야기를 실무자 쪽에서 — 내 자리와 내 스쿼드.
-         ⚠ 2026-10-28 정기미팅에서 «리스트» 탭을 없애고 조직도 안 «트리 / 리스트» 보기로 합치기로 했다(조직도 워크트리 진행 중) — 문장은 «트리와 리스트로 본다»만 적어 어느 쪽이 되어도 맞게 두었다 -->
-    <div class="panel" role="tabpanel" id="org" aria-labelledby="t-org">
+    <!-- 5 피드백 · 평가 — §3 ④ 표 탭 5. 캡처 대신 카드 셋(피드백 초안 · 평가 운영 · 리포트 검수 — 문장은 같은 표 «푸는 방식» 세 줄) -->
+    <div class="panel" role="tabpanel" id="feedback" aria-labelledby="t-feedback">
       <div class="panel-copy">
-        <div class="who-row"><span class="who-chip">전원</span><span class="who-chip">필요할 때</span></div>
-        <h3>팀과 스쿼드, 내가 어디에 속해 있는지 봅니다</h3>
-        <p class="one">본부와 팀으로 이어진 기능 조직도를 트리와 리스트로 봅니다.</p>
+        <div class="who-row"><span class="who-chip">조직장 · 인사담당자</span><span class="who-chip">수시로 · 평가 때</span></div>
+        <h3>평가가 기억이 아니라 기록에 기대나요?</h3>
         <ul class="feat-list">
-          <li>스쿼드는 이름 · 미션 · 기간을 가진 한시 조직입니다. 팀원은 자기 팀에 그대로 남은 채 스쿼드에 들어갑니다.</li>
-          <li>스쿼드마다 미션 · 기간 · 리드 · 구성원 · 담당 프로젝트가 함께 나옵니다.</li>
-          <li>사람을 누르면 그 사람의 프로필 카드가 열립니다.</li>
+          <li><span><span class="ai-mark">AI</span> 피드백 초안은 기록 · OKR 진척 · 1on1 을 근거로 만들고 조직장이 고쳐 보냅니다</span></li>
+          <li><span>정기 평가의 일정과 양식은 인사담당자가 정하고, 등급은 평가자가 직접 고릅니다</span></li>
+          <li><span><span class="ai-mark">AI</span> 리포트 초안은 인사담당자가 검수한 뒤 공개합니다</span></li>
         </ul>
-        <div class="panel-foot"><a class="more-link" href="https://pivit.work/#ch1-axis">대표용 소개 — 두 축으로 보는 조직도 →</a></div>
+        <div class="panel-foot"><a class="more-link" href="https://pivit.work/feedback/">AI 피드백 자세히 →</a></div>
       </div>
-      <figure class="shot">
-        <div class="pv"><div class="pv-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
-          <img src="/assets/fb76fd8f7a96.jpg" width="2160" height="1350" loading="lazy" alt="Pivit 조직도 트리 화면 — 주식회사 피빗_1 회사 51명 아래 대표, 그 아래 경영지원팀과 개발본부가 가지로 갈리고 조직장 카드가 보이는 모습"></div>
-        <figcaption>조직도 › 트리 (데모 조직의 실제 화면 · 예시 인물)</figcaption>
-      </figure>
-    </div>
-
-    <!-- 결재 · 휴가 — pivit-page-approval.html (워크플로우는 어떻게 만드나요 · 전자결재는 어떻게 동작하나요 · 연차는 어떻게 계산하나요 · 요금과 출시 시점)
-         «곧 출시» — 2026-10-28 정기미팅 결정 «워크플로우, 전자 결재, 휴가 기능을 제외한 상태로 베타 테스트». 데모 조직에도 꺼져 있어(/approvals · /leave · /workflows 빈 화면 · 2026-10-29) 화면 대신 카드 셋 -->
-    <div class="panel" role="tabpanel" id="approval" aria-labelledby="t-approval">
-      <div class="panel-copy">
-        <div class="who-row"><span class="who-chip">전원</span><span class="who-chip soon">곧 출시</span></div>
-        <h3>결재와 휴가도, 같은 자리에서 처리합니다</h3>
-        <p class="one">«워크 패키지»로 제공합니다. 출시 시점은 따로 안내해 드립니다.</p>
-        <div class="panel-foot"><a class="more-link" href="https://pivit.work/approval/">결재 · 휴가 자세히 →</a></div>
-      </div>
+      <!--TAB5-->
       <div class="ops3">
-        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-flow"/></svg></span><h4>워크플로우</h4>
-          <p>「100만 원 이상이면 재무팀장 합의 후 대표 승인」처럼 적으면 AI 가 단계를 만들고, 이어서 말로 고칩니다. 개발을 요청하지 않고 관리자가 직접 만듭니다.</p></div>
-        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-doc"/></svg></span><h4>전자결재</h4>
-          <p>양식 하나 채우고 제출하면 끝납니다. 결재선은 회사가 정한 규칙대로 조직장을 찾아 채워지고, 자리를 비우는 동안의 결재는 지정한 대결자에게 갑니다.</p></div>
-        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-sun"/></svg></span><h4>휴가 · 연차</h4>
-          <p>근로기준법에 맞춰 연차를 자동으로 계산합니다. 휴가 신청은 전자결재로 올라가고, 승인되면 조직도 · 1on1 일정 · 스니핏에 따로 알리지 않아도 반영됩니다.</p></div>
+        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-chat"/></svg></span><h4>피드백 초안 <span class="ai-mark">AI</span></h4>
+          <p>기록 · OKR 진척 · 1on1 을 근거로 만들고 조직장이 고쳐 보냅니다.</p></div>
+        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-note"/></svg></span><h4>평가 운영</h4>
+          <p>정기 평가의 일정과 양식은 인사담당자가 정하고, 등급은 평가자가 직접 고릅니다.</p></div>
+        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-doc"/></svg></span><h4>리포트 검수 <span class="ai-mark">AI</span></h4>
+          <p>리포트 초안은 인사담당자가 검수한 뒤 공개합니다.</p></div>
       </div>
+      <!--/TAB5-->
     </div>
 
     <div class="tour-nav" aria-label="탭 넘기기">
@@ -946,60 +1034,119 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
   </div>
 </section>
 
-<!-- ═══ ③ 역할별로 하는 일 — 카드 제목의 «실무자 정보». 세 역할이 Pivit 에서 손으로 하는 일만 적는다(보는 것은 위 탭)
-     출처: 팀원 — pivit-page-snippet.html · pivit-page-resource.html «투입 비율은 누가» · pivit-page-okr.html «사람의 시간과 목표» · pivit-page-feedback.html «팀원은 받은 피드백에 바로 답»
-           조직장 — pivit-page-one-on-one.html · pivit-page-feedback.html · pivit-page-okr.html «KR 드릴다운»
-           관리자 — pivit-page-snippet.html «관리자가 회사 단위로 연결» · screen-org-chart-squad.policy.md §1 접근 조건(스쿼드 생성 = hr_admin) · J. Admin_관리자/org-snapshot-spec.md §5-B (As Of) ═══ -->
-<section id="roles" class="sec-bg">
+<!-- ═══ ⑤ 도입 — ⑤-1 세 단계(§3 ⑤-1 · 소요 시간은 쓰지 않는다 §1-5) · ⑤-2 도입 뒤 각자 하는 일(종전 «역할별로»를 줄여 HR 먼저) · ⑤-3 곧 출시 띠(David 2026-11-28 문구) ═══ -->
+<section id="start">
   <div class="wrap">
     <div class="sec-head center">
-      <span class="eyebrow">역할별로</span>
-      <h2 class="sec-title">누가, 언제, 무엇을 하나요</h2>
+      <span class="eyebrow">도입</span>
+      <h2 class="sec-title">도입은 세 단계입니다</h2>
+    </div>
+    <div class="steps three">
+      <div class="step">
+        <div class="step-n">1</div>
+        <h3>구성원 등록</h3>
+        <p>이메일 입력 · 초대 링크 · Slack 가져오기 · <b>CSV 업로드</b> 중에서 고릅니다</p>
+        <p>CSV 한 장으로 소속과 조직장까지 함께 올립니다</p>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <h3>조직과 도구 설정</h3>
+        <p>조직도 · 조직장 · <b>스쿼드</b>를 정합니다</p>
+        <p>Slack · Notion · Jira · GitHub 를 회사 단위로 한 번 연결합니다</p>
+        <p class="term"><b>스쿼드</b> — 구성원이 자기 팀에 남은 채 들어가는 기간이 정해진 프로젝트 조직</p>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <h3>기록에서 평가까지 운영</h3>
+        <p>구성원은 기록하고 조직장은 1on1 을 엽니다</p>
+        <p>평가 때는 쌓인 기록이 근거가 되고, <b>확인은 사람이</b> 합니다</p>
+      </div>
+    </div>
+
+    <div class="sec-head center sub-head">
+      <h3 class="sec-title">도입 뒤 각자 하는 일</h3>
     </div>
     <div class="roles">
       <div class="role">
-        <div class="role-h"><span class="ic-box"><svg class="ic"><use href="#i-pen"/></svg></span><div><b>팀원</b><span>기록하는 사람</span></div></div>
+        <div class="role-h"><span class="ic-box"><svg class="ic"><use href="#i-plug"/></svg></span><div><b>인사담당자</b><span>판을 깔고 운영하는 사람</span></div></div>
         <ul class="feat-list">
-          <li><span><b>매일</b> 스니핏 한 번 — 오늘 한 일과 컨디션을 적습니다.</span></li>
-          <li><span><b>매달</b> 투입 비율 — 내 시간이 쓰인 프로젝트와 KR 을 적습니다.</span></li>
-          <li><span><b>분기마다</b> 개인 OKR — 팀 KR 을 가리켜 내 KR 을 세웁니다.</span></li>
-          <li><span><b>받을 때</b> 피드백에 바로 답을 남깁니다.</span></li>
+          <li><span><b>처음에:</b> 구성원 등록 · 조직 · 협업 도구 연결</span></li>
+          <li><span><b>프로젝트가 생기면:</b> 스쿼드를 만들고 배정</span></li>
+          <li><span><b>평가 때:</b> 일정 · 양식을 정하고 리포트를 검수</span></li>
         </ul>
       </div>
       <div class="role">
         <div class="role-h"><span class="ic-box"><svg class="ic"><use href="#i-chat"/></svg></span><div><b>조직장</b><span>대화하는 사람</span></div></div>
         <ul class="feat-list">
-          <li><span><b>1on1 전</b> AI 브리핑과 진행 스크립트를 만들어 둡니다.</span></li>
-          <li><span><b>1on1 후</b> AI 가 뽑은 액션 아이템을 다음 1on1 에서 확인합니다.</span></li>
-          <li><span><b>수시로</b> 기록을 근거로 한 피드백 초안을 고쳐 보냅니다.</span></li>
-          <li><span><b>KR 마다</b> 진척률과 기여 중인 팀원을 봅니다.</span></li>
+          <li><span><b>1on1 전:</b> AI 브리핑과 스크립트</span></li>
+          <li><span><b>1on1 후:</b> 액션 아이템 확인</span></li>
+          <li><span><b>수시로:</b> 기록을 근거로 한 피드백</span></li>
         </ul>
       </div>
       <div class="role">
-        <div class="role-h"><span class="ic-box"><svg class="ic"><use href="#i-plug"/></svg></span><div><b>관리자 · HR</b><span>판을 까는 사람</span></div></div>
+        <div class="role-h"><span class="ic-box"><svg class="ic"><use href="#i-pen"/></svg></span><div><b>구성원</b><span>기록하는 사람</span></div></div>
         <ul class="feat-list">
-          <li><span><b>처음에</b> 협업 도구(Slack · Notion · Jira · GitHub)를 회사 단위로 연결합니다.</span></li>
-          <li><span><b>프로젝트가 생기면</b> 스쿼드를 만들고 구성원을 배정합니다.</span></li>
-          <li><span><b>필요할 때</b> 지난 날짜 기준의 조직도를 «조직 스냅샷»에서 다시 봅니다.</span></li>
+          <li><span><b>매일:</b> 업무 기록 한 번</span></li>
+          <li><span><b>매달:</b> 시간 배분</span></li>
+          <li><span><b>분기마다:</b> 개인 OKR</span></li>
         </ul>
       </div>
+    </div>
+
+    <div class="soon-band">
+      <span class="soon">곧 출시</span>
+      <p>전자결재 · 휴가는 <b>곧 출시</b>합니다. «워크 패키지»로 제공하고, 출시 시점은 따로 안내해 드립니다.</p>
+      <a class="more-link" href="https://pivit.work/approval/">결재 · 휴가 자세히 →</a>
     </div>
   </div>
 </section>
 
-<!-- ═══ 신청 — v6 하단 신청 칸 그대로(문구 · 혜택 · 버튼). 버튼만 첫 화면의 «준비 중» 안내를 절대 주소로 가리킨다(이 페이지는 다른 호스트에 선다) ═══ -->
+<!-- ═══ ⑥ 질문 — §3 ⑥ 표. 1 · 2 는 기획서가 정본에서 줄인 답, 3 ~ 7 은 pivit-homepage-v7.html #faq 답 글자 그대로(¶ = 문단). 목록 끝 한 줄은 문의 메일(§1-4) ═══ -->
+<section id="faq" class="sec-bg">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">질문</span>
+      <h2 class="sec-title">인사담당자가 먼저 묻는 것</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq"><summary>구성원 등록은 어떻게 하나요?</summary>
+        <div class="faq-a"><p>이메일 입력 · 초대 링크 · Slack 가져오기 · CSV 업로드 중에서 고릅니다. CSV 로 소속과 조직장까지 한 번에 올릴 수 있습니다.</p></div></details>
+      <details class="faq"><summary>평가 등급은 AI 가 매기나요?</summary>
+        <div class="faq-a"><p>아닙니다. 등급은 평가자가 직접 고르고, AI 의 점수 제안은 참고로만 보입니다. AI 는 기록을 근거로 초안을 만들고, 리포트는 인사담당자가 검수한 뒤 공개합니다.</p></div></details>
+      <details class="faq"><summary>조직장은 누구의 정보를 볼 수 있나요?</summary>
+        <div class="faq-a"><p>조직장은 자신이 맡은 조직의 구성원만 봅니다. 조직장에서 내려오면 그 순간 볼 수 있는 범위도 사라집니다. 볼 자격이 없는 기록은 화면뿐 아니라 AI 입력에도 들어가지 않습니다.</p><p>리소스의 「조직 현황」은 조회 전용이고, 대표는 전사를, 본부장·부문장은 자기 조직을 봅니다. 조직 단위 평균에는 팀원이 직접 추가한 업무 이름이나 KR 제목이 드러나지 않습니다.</p></div></details>
+      <details class="faq"><summary>AI 가 알아서 업무를 바꾸나요?</summary>
+        <div class="faq-a"><p>아닙니다. 모든 AI 기능은 사용자가 버튼을 눌렀을 때만 실행되고, AI 가 투입 비율이나 담당을 바꾸지 않습니다. AI 는 상태를 정리하고 1on1 에서 다룰 주제를 제안합니다. 실제 조정은 매니저와 팀원이 이야기한 뒤 팀원이 직접 저장합니다.</p><p>AI 가 쓴 초안은 노란색(확인 전)으로 표시되고, 사람이 확인하면 초록색으로 바뀝니다.</p></div></details>
+      <details class="faq"><summary>연동한 도구의 데이터는 어떻게 다루나요?</summary>
+        <div class="faq-a"><p>외부 도구의 접속 토큰은 암호화(AES-256)해 저장합니다. Slack DM 은 직원 본인이 명시적으로 동의한 경우에만 가져오고, 동의를 철회하면 그 동의로 가져온 DM 은 복구할 수 없게 파기합니다.</p><p>연동을 해제하면 새로 가져오는 것만 멈추고, 그동안 가져온 기록은 남습니다. 남은 기록을 지우려면 고객지원으로 요청해 주세요.</p></div></details>
+      <details class="faq"><summary>비용이 드나요?</summary>
+        <div class="faq-a"><p>얼리 액세스 기간에는 무료입니다.</p></div></details>
+      <details class="faq"><summary>전자결재와 휴가도 쓸 수 있나요?</summary>
+        <div class="faq-a"><p>곧 출시합니다. 전자결재·워크플로우·휴가는 «워크 패키지»로 제공하고, 출시 시점은 따로 안내해 드립니다.</p></div></details>
+    </div>
+    <p class="faq-more">여기 없는 질문은 <a class="btn btn-md btn-secondary" href="mailto:cs@pivit.work?subject=%5B%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98%5D%20%ED%9A%8C%EC%82%AC%EB%AA%85%20%C2%B7%20%EA%B5%AC%EC%84%B1%EC%9B%90%20%EC%88%98&amp;body=%ED%9A%8C%EC%82%AC%EB%AA%85%3A%20%0D%0A%EA%B5%AC%EC%84%B1%EC%9B%90%20%EC%88%98%3A%20%0D%0A%EA%B6%81%EA%B8%88%ED%95%9C%20%EC%A0%90%3A%20%0D%0A">도입 문의 메일 보내기</a></p>
+  </div>
+</section>
+
+<!-- ═══ ⑦ 신청 · 문의 — §3 ⑦ · §1-4. 응답 기한 문구는 두지 않는다(David 2026-10-31). [먼저 문의하기]는 cs@pivit.work 메일(제목 · 본문 틀이 채워진다) ═══ -->
 <section class="beta" id="beta">
   <div class="wrap">
     <div class="beta-box">
-      <h2>우리 팀 화면으로 <br>직접 써 보세요</h2>
+      <h2>우리 회사에 맞는지, <br>직접 써 보고 판단하세요</h2>
       <div class="beta-perk">얼리 액세스 기간 무료</div>
       <p class="beta-desc">회사 단위로 신청을 받습니다. 운영팀이 확인한 뒤 순서대로 초대해 드립니다.</p>
-      <a href="https://pivit.work/early-access/?from=product-cta" class="btn btn-xl btn-primary">얼리 액세스 신청하기</a>
+      <div class="beta-cta">
+        <a href="https://pivit.work/early-access/?from=product-cta" class="btn btn-xl btn-primary">얼리 액세스 신청하기</a>
+        <a href="mailto:cs@pivit.work?subject=%5B%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98%5D%20%ED%9A%8C%EC%82%AC%EB%AA%85%20%C2%B7%20%EA%B5%AC%EC%84%B1%EC%9B%90%20%EC%88%98&amp;body=%ED%9A%8C%EC%82%AC%EB%AA%85%3A%20%0D%0A%EA%B5%AC%EC%84%B1%EC%9B%90%20%EC%88%98%3A%20%0D%0A%EA%B6%81%EA%B8%88%ED%95%9C%20%EC%A0%90%3A%20%0D%0A" class="btn btn-xl btn-secondary">먼저 문의하기</a>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
+
+<!-- 좁은 화면에서만 — «대표용 소개 ↗»가 GNB 에서 빠지고 푸터 위 한 줄로 내려온다(§3 0) -->
+<div class="rep-line"><div class="wrap"><a href="https://pivit.work/">대표용 소개 <span class="ext" aria-hidden="true">↗</span></a></div></div>
 
 <!-- ═══ 푸터 — 운영 pivit.work 푸터 그대로(PW-2334 #19442 · 배포 저장소 pivit-work/pivit-homepage index.html): 정책 링크 끝 «/» · «공고» 없음(PW-2255 뒤) ·
      정해지지 않은 사업자 정보 셋은 빈 biz-v 로 숨김. 링크는 다른 호스트에서도 열리게 절대 주소로 ═══ -->
@@ -1036,7 +1183,7 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
     });
   });
 
-  // 탭 — 스크립트가 없으면 패널 여섯이 모두 펼쳐진 채 보인다(hidden 은 스크립트가 다시 정한다)
+  // 탭 — 스크립트가 없으면 패널 다섯이 모두 펼쳐진 채 보인다(hidden 은 스크립트가 다시 정한다)
   var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
   var ids = tabs.map(function(t){ return t.getAttribute('data-tab'); });
   var names = tabs.map(function(t){ return t.textContent.replace('곧 출시','').trim(); });
