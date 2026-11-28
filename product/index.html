@@ -745,6 +745,7 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
 .faq-list{margin:0 auto}
 .faq-more{margin-top:24px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;font-size:15px;line-height:22px;color:var(--sub);font-weight:600}
 .beta-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.shots3{display:flex;flex-direction:column;gap:24px}
 @media (max-width:1100px){
 .prob-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 .chain.five{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1001,7 +1002,7 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
       </figure>
     </div>
 
-    <!-- 5 피드백 · 평가 — §3 ④ 표 탭 5. 캡처 대신 카드 셋(피드백 초안 · 평가 운영 · 리포트 검수 — 문장은 같은 표 «푸는 방식» 세 줄) -->
+    <!-- 5 피드백 · 평가 — §3 ④ 표 탭 5. 캡처 셋(피드백 초안 · 평가 운영 · 리포트 검수 — PW-3352) -->
     <div class="panel" role="tabpanel" id="feedback" aria-labelledby="t-feedback">
       <div class="panel-copy">
         <div class="who-row"><span class="who-chip">조직장 · 인사담당자</span><span class="who-chip">수시로 · 평가 때</span></div>
@@ -1013,14 +1014,25 @@ section:not(.sec-bg) .more-body{background:var(--bg-section)}
         </ul>
         <div class="panel-foot"><a class="more-link" href="https://pivit.work/feedback/">AI 피드백 자세히 →</a></div>
       </div>
-      <!--TAB5-->
-      <div class="ops3">
-        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-chat"/></svg></span><h4>피드백 초안 <span class="ai-mark">AI</span></h4>
-          <p>기록 · OKR 진척 · 1on1 을 근거로 만들고 조직장이 고쳐 보냅니다.</p></div>
-        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-note"/></svg></span><h4>평가 운영</h4>
-          <p>정기 평가의 일정과 양식은 인사담당자가 정하고, 등급은 평가자가 직접 고릅니다.</p></div>
-        <div class="op"><span class="ic-box"><svg class="ic"><use href="#i-doc"/></svg></span><h4>리포트 검수 <span class="ai-mark">AI</span></h4>
-          <p>리포트 초안은 인사담당자가 검수한 뒤 공개합니다.</p></div>
+      <!--TAB5 — PW-3352: 카드 셋 자리를 실제 화면 캡처 셋으로. «푸는 방식» 세 줄 순서 = 캡처 ①②③. 셋을 나란히 두면 한 장이 약 250px 라 위에서 아래로 쌓는다.
+           화면 = 로컬 앱 데모 조직 «Pivit» 실화면(2026-11-29 · Playwright · 1440×900 · DPR 1.5 · JPEG). 시드에 평가 사이클 · 리포트가 없어 ② 는 화면으로 사이클을 만들어 찍고,
+           ① AI 초안 글 · ③ 리포트 검수 줄은 서버 응답만 예시로 덮었다 — 캡션 «예시 …». 결재 · 휴가 패키지는 끈 상태로 찍었다(얼리 액세스 회사와 같게 · §1-3) -->
+      <div class="shots3">
+        <figure class="shot">
+          <div class="pv"><div class="pv-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="/assets/4d5ab1650103.jpg" width="2160" height="1350" loading="lazy" alt="Pivit 팀 피드백 화면 — 조직장이 팀원 김지수의 KR «배포 자동화율 98% 달성»(57%) 창에서 노란 칸에 AI 가 채운 피드백 초안을 확인하고, [AI 추천 받기] 옆 [전달] 버튼으로 고쳐 보낼 수 있는 모습"></div>
+          <figcaption>평가 › 수시 피드백 › 팀 피드백 — AI 피드백 초안 (데모 조직의 실제 화면 · 예시 초안)</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="pv"><div class="pv-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="/assets/31c41f587116.jpg" width="2160" height="1350" loading="lazy" alt="Pivit 평가 사이클 관리 › 평가지 화면 — 인사담당자가 «2026 하반기 정기 평가» 사이클의 하향 리뷰 평가지 «2026 하반기 조직장 평가지»에서 평가 방식 · 최종 등급 위치 · 성과와 역량 평가 항목을 고치고 [템플릿 저장]을 누르는 모습"></div>
+          <figcaption>평가 › 정기 평가 › 사이클 관리 › 평가지 (데모 조직의 실제 화면 · 예시 사이클)</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="pv"><div class="pv-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+            <img src="/assets/686bc64d9924.jpg" width="2160" height="1200" loading="lazy" alt="Pivit 리포트 검수 · 발송 화면 — 인사담당자가 «2026 하반기 정기 평가» 구성원 여섯 명의 AI 생성 리포트를 승인 완료 · 발송됨 상태로 확인하고 [승인분 일괄 발송] · [선택 발송 (5)] 버튼으로 공개하는 모습"></div>
+          <figcaption>평가 › 정기 평가 › 리포트 검수 · 발송 (데모 조직의 실제 화면 · 예시 리포트)</figcaption>
+        </figure>
       </div>
       <!--/TAB5-->
     </div>
