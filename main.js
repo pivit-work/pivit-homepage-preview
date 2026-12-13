@@ -706,7 +706,7 @@
   const s5Cards = gsap.utils.toArray('.s5__card');
   if (s5 && s5Cards.length) {
     // 배경 큰 원: 섹션이 지나가는 동안 스크롤에 비례해 커짐
-    gsap.fromTo('.s5__ellipse', { scale: 0.55 }, { scale: 1.15, ease: 'none',
+    gsap.fromTo('.s5__ellipse', { scale: 0.85 }, { scale: 1.15, ease: 'none',   // 0.55 로 시작하면 섹션 4 카드 아래가 한참 비어 보여(Figma 는 원이 섹션 상단부터) 시작 배율을 올림
       scrollTrigger: { trigger: s5, start: 'top bottom', end: 'bottom top', scrub: true } });
     // 가운데 문장: 뷰포트 아래쪽(85%)에 들어오면 한 글자씩 순서대로 드러난다
     const cap = s5.querySelector('.s5__caption');
@@ -725,11 +725,12 @@
     }
     s5Cards.forEach((card) => {
       const depth = parseFloat(card.dataset.depth || '1');
-      gsap.fromTo(card, { opacity: 0, yPercent: 12, scale: 0.96 },
+      gsap.fromTo(card, { opacity: 0, yPercent: 0, scale: 0.96 },
         { opacity: 1, yPercent: 0, scale: 1, duration: 1.1, ease: EASE,
           scrollTrigger: { trigger: card, start: 'top 90%', toggleActions: 'play none none reverse' } });
+      // 패럴랙스는 섹션이 들어오는 순간 0 에서 시작해 위로만 흐른다 — 처음부터 +120 만큼 내려가 있으면 섹션 4 카드와의 간격이 Figma(0)보다 훨씬 커 보였다
       const amp = MOBILE ? 40 : 120;                                      // 모바일은 프레임이 작아 진폭 축소
-      gsap.fromTo(card, { y: amp * depth }, { y: -amp * depth, ease: 'none',
+      gsap.fromTo(card, { y: 0 }, { y: -amp * depth, ease: 'none',
         scrollTrigger: { trigger: s5, start: 'top bottom', end: 'bottom top', scrub: true } });
     });
   }
